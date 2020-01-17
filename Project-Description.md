@@ -14,10 +14,9 @@ The software shall meet the following requirements before final delivery to the 
 
 ### Addon Features
 4. The software shall support user ratings.
-5. Text posts shall be available alongside a picture post or standalone.
-6. The software shall prevent spam by restricting the number of posts a user can upload in a 24 hours period.
-7. The software shall not ask or collect any personal information. The user's email address is exempt from this requirement.
-    
-    7.1 The user's email address shall only be used to communicate account information to the user.
+5. The software shall prevent spam by having a posting cooldown.
+6. Posts can be composed of plain text, plain image or a combination of both.
+7. The software shall include a messaging service.
+
 
  
