@@ -4,7 +4,7 @@ This page covers the project detailed description.
 ## Objective
 Developed in the scope of the SOEN 341 course at Concordia University, the project goal is to create a simplified version of Instagram. The end-product shall contain the core features of Instagram complemented with unique and new features determined by the team.
 
-## Requirements
+## Requirements Overview
 The software shall meet the following requirements before final delivery to the customer.
 
 ### Core Features
