@@ -10,12 +10,16 @@ The software shall meet the following requirements before final delivery to the 
 ### Core Features
 1. The software shall allow the user to post a picture.
 2. The software shall allow users to follow others.
+
+    2.1 All followers shall receive a notification of a new post.
 3. The software shall support user comments on all posts.
 
 ### Addon Features
 4. The software shall support user ratings.
 5. The software shall prevent spam by having a posting cooldown.
-6. Posts can be composed of plain text, plain image or a combination of both.
+
+    5.1 Posting cooldown shall be dictated by the user's average post rating. Poor ratings will increase the cooldown, while high ratings will decrease it.
+6. Posts shall be composed of plain text, plain image or a combination of both.
 7. The software shall include a messaging service.
 
 
