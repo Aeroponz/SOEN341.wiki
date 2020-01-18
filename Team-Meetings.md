@@ -1,4 +1,3 @@
-# Team Meetings
 Here, we keep track of all topics discussed and decisions taken during scrums or sprint plannings, as well as impromptu meetings.
 
 ## 2020-01-17 Meeting 1 - In person
