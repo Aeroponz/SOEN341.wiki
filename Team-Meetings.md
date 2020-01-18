@@ -1,7 +1,7 @@
 # Team Meetings
-Here, we keep track of all topics discussed and decisions taken during scrums or sprint plannings.
+Here, we keep track of all topics discussed and decisions taken during scrums or sprint plannings, as well as impromptu meetings.
 
-## 2020-01-17 Meeting 1
+## 2020-01-17 Meeting 1 - In person
 ### Topics
 - Introductions
 - Tech to be used for the project
@@ -9,6 +9,7 @@ Here, we keep track of all topics discussed and decisions taken during scrums or
 - GitHub familiarisation
 - Like/Dislike System (Classic upvote/downvote vs. swipe left/right)
 - Normal feed and Hot feed (featured if the post is popular enough - determined by number of likes/dislikes)
+- Reporting system (for inappropriate content)
 - The team will be using Discord to communicate 
 
 ### Decisions
@@ -17,4 +18,22 @@ Here, we keep track of all topics discussed and decisions taken during scrums or
 - A rating system will be implemented to allow the filtering of good/bad content. (TA Approved)
 - We will have a Hot feed displaying the most popular posts based on number of likes and dislikes
 - The rating system will be used in the "Posting Cooldown" feature. This feature will dictate the amount of time a user must wait in between posts. A user's posting cooldown will decrease as his post rating average goes up, or increase if his post rating average goes down. (TA Seal of Approval :+1:)
+- We will implement a reporting system so as to regulate the content (nothing inappropriate)
 - Posts can be a single picture, plain text or a combination of both.
+
+### Questions
+- None for the moment
+
+## 2020-01-18 Meeting 2 - Discord Discussion
+### Topics
+- Discover feed vs. Hot feed
+- Use of hashtags
+- post privacy
+
+### Decisions
+- We decided in the end to not have a Hot feed (where the most popular posts of the people the user follows would be displayed) since it would be redundant to have two feeds (Hot and normal feed) displaying the same content, just in a different order. Instead we decided we would have a Discover feed which would enable users to discover new content through hashtag searches.
+- In order for posts to be visible to the public (i.e. a user could find a post even if they are not following that account if and only if there was a hashtag added to the post), it is necessary to be able classify these posts, and this will be done through the usage of hashtags.
+- Unless the user adds a hashtag to their post, their posts will only be visible to their followers (i.e. The only way to see a post is to have it in your normal feed, meaning you are following that user, or through a hashtag search). This enables users to have control over their content to decide which posts they want others to be able to discover, and which they want to share privately with their followers.
+
+### Questions
+- In order to maintain the privacy of posts (according to whether a hashtag is included within the post or not), this would mean that when viewing the profile of a user, the content should not be displayed, or only posts with a hashtag are to be displayed. The latter is likely to be the better solution, this way a user could decide to follow an account based on the content they publish, rather than not being able to see any of the content when viewing the profile page.
