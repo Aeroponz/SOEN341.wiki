@@ -9,5 +9,6 @@ Welcome to the SOEN341 wiki!
 
 
 ## Team Info
+[Members](https://github.com/Aeroponz/SOEN341.wiki.git)
 
 ## About
