@@ -1,0 +1,1 @@
+Here we include various wireframes of the website to determine what format we want to use for our application
