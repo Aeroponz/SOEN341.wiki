@@ -2,17 +2,14 @@
 Here, we describe the colour palette of the application
 
 ### Light mode
-* Background: White
-* Primary Colour:
-* Secondary Colour:
-* Button Colour:
-* Text Colour:
+* Background: #F5F8FA
+* Box background: White
+* Button Colour: #1DA1F2
+* Text Colour: Black
 * Menu Colour:
 
 ### Dark mode
-* Background: Black? Grey?
-* Primary Colour:
-* Secondary Colour:
+* Background: #14171A
 * Button Colour:
 * Text Colour:
 * Menu Colour:
