@@ -1,4 +1,4 @@
-### The Blu development team:
+### The Blu Development Team:
 
 * Alya Naseer (Git Username: AlyaNaseer)
 * Jasen Ratnam (Git Username: JasenRatnam)
