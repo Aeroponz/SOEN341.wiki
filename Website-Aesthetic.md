@@ -19,6 +19,7 @@ Here, we describe the colour palette of the application
 
 ## Icons/Buttons
 Include images of potential icons we can use below
+![LogoSquare](https://user-images.githubusercontent.com/59668089/73095092-de6b6300-3eaf-11ea-8ef4-1f5852212f22.png)
 
 ## Font(s)
 Include the name of potential fonts below
