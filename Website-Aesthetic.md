@@ -23,5 +23,5 @@ Here, we describe the colour palette of the application
 ## Font(s)
 Include the name of potential fonts below
 
-* Magento (Blu font)
+* Brush Script MT - Italic (Blu font)
 * Calibri
