@@ -7,7 +7,7 @@ Welcome to the SOEN341 wiki!
 
 [Website Aesthetic](https://github.com/Aeroponz/SOEN341/wiki/Website-Aesthetic)
 
-[User Stories] (https://github.com/Aeroponz/SOEN341.wiki.git)
+[User Stories] (https://github.com/Aeroponz/SOEN341/wiki/User-Stories)
 
 
 ## Team Info
