@@ -1,5 +1,5 @@
 Logo V2:
-![Header](https://github.com/Aeroponz/SOEN341/blob/feature/LogoUpdate/Ressources/Header.png)
+![Header](https://github.com/Aeroponz/SOEN341/blob/develop/Ressources/Header.png)
 
 Logo of Blu in a square format:
 ![LogoSquare](https://user-images.githubusercontent.com/59668089/73095092-de6b6300-3eaf-11ea-8ef4-1f5852212f22.png)
