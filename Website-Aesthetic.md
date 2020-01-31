@@ -8,6 +8,7 @@ Here, we describe the colour palette of the application
 * Text Colour: Black 
 * Menu Colour: #F5F8FA
 * Top Bar Colour: #0066cc
+* Top Bar Mouse Highlight: #006699
 
 ### Dark mode
 * Background: #121212
@@ -16,6 +17,7 @@ Here, we describe the colour palette of the application
 * Text Colour: White #FFFFFF
 * Menu Colour: #121212
 * Top Bar Colour: #000033
+* Top Bar Mouse Highlight: #333366
 
 
 
