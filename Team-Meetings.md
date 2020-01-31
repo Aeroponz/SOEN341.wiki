@@ -57,3 +57,14 @@ Here, we keep track of all topics discussed and decisions taken during scrums or
 
 ### Questions
 N/A
+
+## 2020-01-24 Meeting 4 - In-person
+### Topics
+- Picture Storage via relative paths.
+- User Stories and sub-task.
+
+### Decisions
+- Pictures (.JPG / .PNG) will be stored in a distinct DB. Posts will fetch their respective pictures via the file path store within the post. (Path will be stored on as text)
+
+### Questions
+N/A
