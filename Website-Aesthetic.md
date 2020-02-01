@@ -9,6 +9,7 @@ Here, we describe the colour palette of the application
 * Menu Colour: #F5F8FA
 * Top Bar Colour: #0066cc
 * Top Bar Mouse Highlight: #006699
+* Grey Highlights and Frame Edges: #E8E8E8
 
 ### Dark mode
 * Background: #121212
