@@ -29,4 +29,6 @@ Here, we describe the colour palette of the application
 Include the name of potential fonts below
 
 * Brush Script MT - Italic (Blu font)
-* Calibri
+* Calibri Bold (Username on top of post frame)
+* Calibri Light (Time delta on top of post frame)
+* Calibri Regular
