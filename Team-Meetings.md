@@ -1,6 +1,8 @@
 Here, we keep track of all topics discussed and decisions taken during scrums or sprint plannings, as well as impromptu meetings.
 
 ## 2020-01-17 Meeting 1 - In-person
+### Participants: All team members
+### Meeting Length: 80 mins
 ### Topics
 - Introductions
 - Tech to be used for the project
@@ -24,6 +26,8 @@ Here, we keep track of all topics discussed and decisions taken during scrums or
 - None for the moment
 
 ## 2020-01-18 Meeting 2 - Discord Discussion
+### Participants: All team members
+### Meeting Length: 60 mins
 ### Topics
 - Discover feed vs. Hot feed
 - Use of hashtags
@@ -38,6 +42,8 @@ Here, we keep track of all topics discussed and decisions taken during scrums or
 - In order to maintain the privacy of posts (according to whether a hashtag is included within the post or not), this would mean that when viewing the profile of a user, the content should not be displayed, or only posts with a hashtag are to be displayed. The latter is likely to be the better solution, this way a user could decide to follow an account based on the content they publish, rather than not being able to see any of the content when viewing the profile page.
 
 ## 2020-01-24 Meeting 3 - In-person
+### Participants: All team members
+### Meeting Length: 45 mins
 ### Topics
 - Implementation of the rating system
 - Database planning (User fields, Post fields)
@@ -59,6 +65,8 @@ Here, we keep track of all topics discussed and decisions taken during scrums or
 N/A
 
 ## 2020-01-24 Meeting 4 - In-person
+### Participants: All team members
+### Meeting Length: 50 mins
 ### Topics
 - Picture Storage via relative paths.
 - User Stories and sub-task.
