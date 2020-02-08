@@ -76,3 +76,17 @@ N/A
 
 ### Questions
 N/A
+
+## 2020-02-07 Meeting 5 - In-person
+### Participants: All team members
+### Meeting Length: 30 mins
+### Topics
+- Database options
+- Defining User Stories and Tasks for the remainder of the Sprint
+- CI
+
+### Decisions
+- Nothing noteworthy
+
+### Questions
+N/A
