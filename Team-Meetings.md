@@ -1,7 +1,7 @@
 Here, we keep track of all topics discussed and decisions taken during scrums or sprint plannings, as well as impromptu meetings.
 
 ## 2020-01-17 Meeting 1 - In-person
-### Participants: All team members
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
 ### Meeting Length: 80 mins
 ### Topics
 - Introductions
@@ -26,7 +26,7 @@ Here, we keep track of all topics discussed and decisions taken during scrums or
 - None for the moment
 
 ## 2020-01-18 Meeting 2 - Discord Discussion
-### Participants: All team members
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
 ### Meeting Length: 60 mins
 ### Topics
 - Discover feed vs. Hot feed
@@ -42,7 +42,7 @@ Here, we keep track of all topics discussed and decisions taken during scrums or
 - In order to maintain the privacy of posts (according to whether a hashtag is included within the post or not), this would mean that when viewing the profile of a user, the content should not be displayed, or only posts with a hashtag are to be displayed. The latter is likely to be the better solution, this way a user could decide to follow an account based on the content they publish, rather than not being able to see any of the content when viewing the profile page.
 
 ## 2020-01-24 Meeting 3 - In-person
-### Participants: All team members
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
 ### Meeting Length: 45 mins
 ### Topics
 - Implementation of the rating system
@@ -65,7 +65,7 @@ Here, we keep track of all topics discussed and decisions taken during scrums or
 N/A
 
 ## 2020-01-24 Meeting 4 - In-person
-### Participants: All team members
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
 ### Meeting Length: 50 mins
 ### Topics
 - Picture Storage via relative paths.
@@ -78,7 +78,7 @@ N/A
 N/A
 
 ## 2020-02-07 Meeting 5 - In-person
-### Participants: All team members
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
 ### Meeting Length: 30 mins
 ### Topics
 - Database options
@@ -87,6 +87,47 @@ N/A
 
 ### Decisions
 - Nothing noteworthy
+
+### Questions
+N/A
+
+## 2020-02-10 Meeting 6 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 45 mins
+### Topics
+- Progress Update
+- Reassigning issues
+- Continuous Integration Configuration and Test Plan
+
+### Decisions
+N/A
+
+### Questions
+N/A
+
+## 2020-02-12 Meeting 7 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 30 mins
+### Topics
+- Sprint Review
+- Closing Issues (GitHub Keywords)
+- CI builds are up and running.
+
+### Decisions
+- Dropping Java, Unit tests will be in PHP
+
+### Questions
+N/A
+
+## 2020-02-13 Meeting 8 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 45 mins
+### Topics
+- Sprint Planning
+- Demo Planning
+
+### Decisions
+N/A
 
 ### Questions
 N/A
