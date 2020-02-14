@@ -1,4 +1,4 @@
-![](https://github.com/Aeroponz/SOEN341/blob/develop/src/GenericResources/Header.png)
+![](https://github.com/Aeroponz/SOEN341/blob/develop/src/pages/GenericResources/Header.png)
 Welcome to the SOEN341 wiki!
 
 ## Table of Contents
