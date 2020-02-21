@@ -146,3 +146,18 @@ N/A
 
 ### Questions
 N/A
+
+## 2020-02-21 Meeting 9 - In-Person Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 30 mins
+### Topics
+- Sprint 3 scrum
+- Demonstrated to TA latest progress
+- Clarified some user stories
+- Will need to do a block diagram
+
+### Decisions
+N/A
+
+### Questions
+- Does the app need to be public or can it be local? TA: it can be local
