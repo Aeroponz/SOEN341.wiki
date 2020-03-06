@@ -20,7 +20,6 @@ The software shall meet the following requirements before final delivery to the 
 
     5.1 Posting cooldown shall be dictated by the user's average post rating. Poor ratings will increase the cooldown, while high ratings will decrease it.
 6. Posts shall be composed of plain text, plain image or a combination of both.
-7. The software shall include a messaging service.
 
 
  
