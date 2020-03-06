@@ -24,7 +24,7 @@ The software shall meet the following requirements before final delivery to the 
 6. Posts shall be composed of plain text, plain image or a combination of both.
 
 ## Software Architecture
-![](https://github.com/Aeroponz/SOEN341/blob/feature/BluArchitecture/src/pages/GenericResources/BluArch.png)
+![](https://github.com/Aeroponz/SOEN341/blob/develop/src/pages/GenericResources/BluArch.png)
 
 
  
