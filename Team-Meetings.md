@@ -161,3 +161,59 @@ N/A
 
 ### Questions
 - Does the app need to be public or can it be local? TA: it can be local
+
+## 2020-02-24 Meeting 10 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 25 mins
+### Topics
+- Scrum
+- Discussion on coding practices
+- Travis CI Problems
+
+### Decisions
+N/A
+
+### Questions
+N/A
+
+## 2020-03-01 Meeting 11 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 40 mins
+### Topics
+- Restructuring Code into classes, namespaces etc.
+- Travis CI Problems
+- New Unit Tests
+
+### Decisions
+- Code overhaul. Broke everything :) 
+
+### Questions
+N/A
+
+## 2020-03-05 Meeting 12 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 20 mins
+### Topics
+- Sprint Review
+- Finishing core features
+- Integration of feed pages
+
+### Decisions
+N/A
+
+### Questions
+N/A
+
+## 2020-03-06 Meeting 13 - In-person Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 30 mins
+### Topics
+- Discussion of what's left to do
+- Logging bugs into GitHub
+- Planning new unit tests
+
+### Decisions
+- Dropping the Instant Messaging feature due to time constraint 
+
+### Questions
+N/A
