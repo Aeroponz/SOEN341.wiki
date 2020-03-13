@@ -8,6 +8,8 @@ Welcome to the SOEN341 wiki!
 
 [Website Aesthetic](https://github.com/Aeroponz/SOEN341/wiki/Website-Aesthetic)
 
+[Verification & Validation](https://github.com/Aeroponz/SOEN341/wiki/Verification-&-Validation)
+
 ## Team Info
 [Members](https://github.com/Aeroponz/SOEN341/wiki/Members)
 
