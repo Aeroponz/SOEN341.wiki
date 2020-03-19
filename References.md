@@ -20,7 +20,12 @@ https://stackoverflow.com/questions/177323/how-to-read-the-last-row-with-sql-ser
 ### PHP
 * How to keep input fields after page refresh
 https://www.gamedev.net/forums/topic/564843-how-to-keep-input-fields-after-page-refresh/
+* Check if user already exists without submitting form
+https://codewithawa.com/posts/check-if-user-already-exists-without-submitting-form
+
 
 ### JavaScript
 * JS Regex (1 number, 1 letter, 1 special character)
 https://stackoverflow.com/questions/9587907/how-to-check-if-string-has-at-least-one-letter-number-and-special-character-in
+* Passing HTML input value as a Javascript function parameter
+https://stackoverflow.com/questions/21397743/passing-html-input-value-as-a-javascript-function-parameter
