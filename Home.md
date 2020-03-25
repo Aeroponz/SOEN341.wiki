@@ -6,6 +6,8 @@ Welcome to the SOEN341 wiki!
 
 [Team Meetings](https://github.com/Aeroponz/SOEN341/wiki/Team-Meetings)
 
+[Coding Standards](https://github.com/Aeroponz/SOEN341/wiki/Coding-Standards)
+
 [Website Aesthetic](https://github.com/Aeroponz/SOEN341/wiki/Website-Aesthetic)
 
 [Verification & Validation](https://github.com/Aeroponz/SOEN341/wiki/Verification-&-Validation)
