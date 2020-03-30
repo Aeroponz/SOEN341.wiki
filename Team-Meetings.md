@@ -204,6 +204,20 @@ N/A
 ### Questions
 N/A
 
+## 2020-03-13 Meeting 14 - In-person Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 30 mins
+### Topics
+- Discussion name convention that will be used
+- Discussion of tasks left to do
+- Assignment of tasks remaining
+
+### Decisions
+See [Coding Standards](https://github.com/Aeroponz/SOEN341/wiki/Coding-Standards)
+
+### Questions
+N/A
+
 ## 2020-03-06 Meeting 13 - In-person Meeting
 ### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
 ### Meeting Length: 30 mins
