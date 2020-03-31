@@ -24,6 +24,4 @@ Developed in the scope of the SOEN 341 course at Concordia University, Blu is a 
 ### Privacy
 Blu values privacy, that's why we won't ask for any personal information. Users are not required to provide their email address during the account creation. Users can provide their email address voluntarily; their email will only be used to notify them about critical account information update (e.g. account recovery). 
 
-Users also control who can see their posts. If the user uses a hashtag in their post, the post will be viewable by any other Blu user. Users who do not wish to share their posts publicly are asked not to include any hashtags, that way the post will only be shared with the poster's followers.
-
-The photos uploaded can have tags added to them if the user wants their photo discovered in the "Hot" feed, otherwise, it will be only viewable by followers.
+Users also control who can see their posts. If the user uses a hashtag in their post, the post will be viewable by any other Blu user within the “Hot” feed. Users who do not wish to share their posts publicly are asked not to include any hashtags, that way the post will only be shared with the poster's followers.
