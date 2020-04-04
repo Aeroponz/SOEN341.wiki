@@ -27,5 +27,5 @@ The software shall meet the following requirements before final delivery to the 
 ![](https://github.com/Aeroponz/SOEN341/blob/develop/src/pages/GenericResources/BluArchitectureRevised2.png)
 
 ## UML Class Diagram
-Click diagram to enlarge.
+Click the diagram to enlarge.
 [![](https://user-images.githubusercontent.com/59668089/78453368-2ef4fe80-765f-11ea-9695-f5fc5b1d3d80.png)](https://user-images.githubusercontent.com/59668089/78453368-2ef4fe80-765f-11ea-9695-f5fc5b1d3d80.png)
