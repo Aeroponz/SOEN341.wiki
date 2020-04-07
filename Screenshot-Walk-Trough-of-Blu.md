@@ -7,3 +7,6 @@ Sign up page of Blu, create a new user account
 
 If the user does not follow the username and password requirements
 
+![First Signup](https://user-images.githubusercontent.com/59668089/78713177-d8e6bc00-78e7-11ea-90a2-7c42344beb20.png)
+
+Ask for an email when entering web-app for the first time
