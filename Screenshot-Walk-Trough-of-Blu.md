@@ -10,3 +10,7 @@ If the user does not follow the username and password requirements
 ![First Signup](https://user-images.githubusercontent.com/59668089/78713177-d8e6bc00-78e7-11ea-90a2-7c42344beb20.png)
 
 Ask for an email when entering web-app for the first time
+
+![Login Page](https://user-images.githubusercontent.com/59668089/78713324-18150d00-78e8-11ea-9c93-011ce73b5b93.png)
+
+Login page of Blu, log into a user account
