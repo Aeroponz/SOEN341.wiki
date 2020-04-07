@@ -11,6 +11,10 @@ If the user does not follow the username and password requirements
 
 Ask for an email when entering web-app for the first time
 
+### Login page
 ![Login Page](https://user-images.githubusercontent.com/59668089/78713324-18150d00-78e8-11ea-9c93-011ce73b5b93.png)
 
 Login page of Blu, log into a user account
+
+![Login wrong format](https://user-images.githubusercontent.com/59668089/78713488-5d393f00-78e8-11ea-87cb-fee9c0c7cb41.png)
+If the user enters the wrong password for a user account
