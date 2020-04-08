@@ -231,3 +231,53 @@ See [Coding Standards](https://github.com/Aeroponz/SOEN341/wiki/Coding-Standards
 
 ### Questions
 N/A
+
+## 2020-03-18 Meeting 15 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 30 mins
+### Topics
+- Discussion of tasks left to do
+- Sprint 4 planning
+
+### Decisions
+N/A
+
+### Questions
+N/A
+
+## 2020-03-25 Meeting 16 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 15 mins
+### Topics
+- Scrum
+
+### Decisions
+N/A
+
+### Questions
+N/A
+
+## 2020-03-31 Meeting 17 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 40 mins
+### Topics
+- Final Presentation organization
+- Review of Sprint 4.
+- Review of Backlog
+
+### Decisions
+N/A
+
+## 2020-04-02 Meeting 18 - Discord Meeting
+### Participants: Nathan, Alya, Jasen, Pierre-Alexis, Jean-Philippe
+### Meeting Length: 60 mins
+### Topics
+- Final Presentation slide finalization
+- Presentation dry run
+- Final report division of labour
+
+### Decisions
+N/A
+
+### Questions
+N/A
