@@ -12,7 +12,7 @@ Welcome to the SOEN341 wiki!
 
 [Verification & Validation](https://github.com/Aeroponz/SOEN341/wiki/Verification-&-Validation)
 
-[Screenshot WalkTrough of Blu](https://github.com/Aeroponz/SOEN341/wiki/Screenshot-Walk-trough-of-Blu)
+[Screenshot WalkTrough of Blu](https://github.com/Aeroponz/SOEN341/wiki/Screenshot-Walk-Through-of-Blu)
 
 ## Team Info
 [Members](https://github.com/Aeroponz/SOEN341/wiki/Members)
